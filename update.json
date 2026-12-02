@@ -1,0 +1,9 @@
+{
+  "stable": {
+    "versionCode": 14,
+    "versionName": "1.2.1",
+    "url": "https://github.com/jsqwz/katago-qibao-release/releases/download/v1.2.1/katago-qibao.apk",
+    "sha256": "<发布那版 APK 的 sha256sum 完整值>",
+    "notes": "修复 iKataGo 连接、变化树、新增检查更新"
+  }
+}
