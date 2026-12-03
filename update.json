@@ -3,7 +3,7 @@
     "versionCode": 11,
     "versionName": "1.1.0",
     "url": "https://github.com/jsqwz/katago-qibao-release/releases/download/v1.1/katago-qibao-1.1.apk",
-    "sha256": "fcc1702e388d52f54324199765de494e31c614784171a9db2b07f2b168c42d12",
-    "notes": "1.1 正式版：KataGo 版本自适应、检查更新、修复首盘重复启动引擎"
+    "sha256": "eb45303e3beee54455198831bca1c7a09a65df51ad8130bf50d4854ad645bde6",
+    "notes": "1.1 更新：修复变化树点击清盘、iKataGo 二刷12秒失败、引擎启动被空闲超时误杀；加入检查更新"
   }
 }
