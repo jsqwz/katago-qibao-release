@@ -4,6 +4,6 @@
     "versionName": "1.2.0",
     "url": "https://github.com/jsqwz/katago-qibao-release/releases/download/katago-qibao/katago-qibao-1.2.apk",
     "sha256": "e0388c8c96aec39c7154d1202952c1e76ac56550c1e0eb58e22396ce2b14ca58",
-    "notes": "1.2 更新：控制中心棋钟移至第三行最右；超级鹰眼、吻合度依次递补，局部研究补入第二行空位。"
+    "notes": "1.2版更新内容：\n架构全新修改，新版更稳定今后更容易维护\n引擎全部更新为最新版katago1.18.2，支持opencl和Vulkan，天玑芯片全面兼容，支持大多数国产显卡\n支持权重导入，用户可自行导入自己喜欢的权重\n增加围棋宝典功能，用户自行建立库文件，也可分享和导入其它用户库文件\n界面较1.1版全面更新"
   }
 }
